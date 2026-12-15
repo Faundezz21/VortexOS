@@ -1,0 +1,8 @@
+.toolchain/
+platform-tools/
+apple-tv-launcher/build/
+*.apk
+*.zip
+*.keystore
+*.log
+.tmp-exhibit/
